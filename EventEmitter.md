@@ -10,8 +10,6 @@ BaseObject
 
 ---
 
-# EventEmitter
-
 ## Constructor
 
 
