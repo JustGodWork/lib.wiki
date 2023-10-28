@@ -2,9 +2,6 @@
 
 AddText
 
- Reference : Frazzle <3
-
-
 ```lua
 function AddText(str: string)
 ```
